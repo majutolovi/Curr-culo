@@ -1,0 +1,86 @@
+/* Reset some basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General body and layout styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f7f8f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #2c3e50;
+}
+
+header .title {
+    font-size: 1.2rem;
+    color: #7f8c8d;
+}
+
+header .contact-info p {
+    font-size: 1rem;
+    margin: 5px 0;
+}
+
+header .contact-info a {
+    color: #2980b9;
+    text-decoration: none;
+}
+
+section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: #2c3e50;
+    border-bottom: 2px solid #2980b9;
+    padding-bottom: 5px;
+}
+
+.job, .degree, .certifications {
+    margin-bottom: 20px;
+}
+
+.job h3, .degree h3, .certifications h3 {
+    font-size: 1.3rem;
+    color: #333;
+}
+
+.job ul, .certifications ul {
+    list-style-type: square;
+    margin-left: 20px;
+}
+
+.skills ul {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #888;
+    margin-top: 40px;
+}
+
+footer p {
+    padding-top: 20px;
+}
